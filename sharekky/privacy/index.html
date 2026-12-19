@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>プライバシーポリシー — シェアッキー（Sharekky）</title>
+<meta name="description" content="シェアッキー（Sharekky）のプライバシーポリシー。取得する情報と利用目的、通信の秘密、外部への情報送信、保存期間、削除と開示の方法。">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#E6E1D7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161513" media="(prefers-color-scheme: dark)">
+<link rel="alternate" hreflang="ja" href="https://ryozowski.github.io/sharekky/privacy/">
+<link rel="alternate" hreflang="en" href="https://ryozowski.github.io/sharekky/privacy/en.html">
+<link rel="icon" href="/sharekky/icon.png">
+<link rel="apple-touch-icon" href="/sharekky/icon.png">
+<link rel="stylesheet" href="/sharekky/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/sharekky/"><img src="/sharekky/icon.png" width="32" height="32" alt=""><span>シェアッキー</span></a>
+    <nav class="nav" aria-label="ページ"><a href="/sharekky/">サポート</a><a href="/sharekky/terms/">利用規約</a><a href="/sharekky/privacy/" aria-current="page">プライバシーポリシー</a><a href="/sharekky/account-deletion/">アカウント削除</a><a href="/sharekky/tokushoho/">特定商取引法</a></nav>
+    <a class="tool" href="en.html" hreflang="en" lang="en">English</a>
+  </div>
+</header>
+<main class="narrow">
+<article class="doc">
+<h1>プライバシーポリシー</h1>
+<p class="meta">最終更新日: 2026 年 12 月 19 日</p>
+<nav class="toc" aria-label="目次"><b>目次</b><ol><li><a href="#policy">基本方針</a></li><li><a href="#collect">取得する情報と利用目的</a></li><li><a href="#visible">ほかの利用者に見えるもの</a></li><li><a href="#secrecy">通信の秘密と、運営者が日記の中身を見るとき</a></li><li><a href="#device">端末内に保存する情報</a></li><li><a href="#permissions">端末の権限の利用</a></li><li><a href="#external">外部への情報送信について</a></li><li><a href="#third-party">第三者への提供と、外国での取り扱い</a></li><li><a href="#retention">保存期間</a></li><li><a href="#security">安全管理措置</a></li><li><a href="#deletion">情報の削除</a></li><li><a href="#requests">開示・訂正・利用停止等の請求</a></li><li><a href="#children">子どものプライバシー</a></li><li><a href="#changes">本ポリシーの変更</a></li><li><a href="#operator">運営者・お問い合わせ</a></li></ol></nav>
+
+<h2 id="policy">基本方針</h2>
+<p>シェアッキー（以下「本アプリ」）は、大切な人とだけ書き合う交換日記のアプリです。運営者（ryozowski。個人で運営しています）は、本ポリシーに定める範囲で利用者の情報を取得し、定めた目的にのみ利用します。</p>
+<ul>
+  <li>日記は、運営者のサーバー（Google の Firebase）に保存し、同じ日記のメンバーの端末に届けます</li>
+  <li>利用者どうしのやりとりは、電気通信事業法の「通信の秘密」として扱います。運営者が日記の中身を見るのがどのようなときかは、「通信の秘密と、運営者が日記の中身を見るとき」に書いています</li>
+  <li>本アプリには、広告（Google AdMob）、利用状況の計測（Google アナリティクス）、不具合の記録（Firebase Crashlytics）の仕組みが入っています。どこに何を送るかは「外部への情報送信について」に書いています</li>
+  <li>「鍵」は、日記に入るためのリンクと QR コードの呼び名です。暗号化の鍵のことではありません</li>
+  <li>本ポリシーは iOS 版について書いています。Android 版を提供するときは、本ポリシーを改めます</li>
+</ul>
+<h2 id="collect">取得する情報と利用目的</h2>
+<div class="table-wrap"><table class="stack">
+<thead><tr><th>取得する情報</th><th>取得のしかた</th><th>利用目的</th></tr></thead>
+<tbody>
+<tr><td data-label="取得する情報">ログインの情報（Apple・Google のアカウントの識別子。Google でログインしたときは、Google から届くメールアドレス・表示名・プロフィール写真の URL も）</td><td data-label="取得のしかた">ログインしたとき</td><td data-label="利用目的">アカウントをつくり、本人のものだと確かめるため。Google の表示名と写真は、本アプリの画面では使いません。Apple には、名前とメールアドレスを求めていません</td></tr>
+<tr><td data-label="取得する情報">名前・プロフィール画像・日記ごとのニックネームとインクの色</td><td data-label="取得のしかた">利用者の入力</td><td data-label="利用目的">日記のメンバーに、だれが書いたかを示すため</td></tr>
+<tr><td data-label="取得する情報">生まれた年</td><td data-label="取得のしかた">利用者の入力</td><td data-label="利用目的">13 歳以上かどうかを確かめるため。ほかの利用者には表示しません</td></tr>
+<tr><td data-label="取得する情報">日記の中身（文章・写真・動画・返信・リアクション、日記の名前・表紙・紙、書いた日時）</td><td data-label="取得のしかた">利用者の入力</td><td data-label="利用目的">日記を保存し、同じ日記のメンバーに届けるため</td></tr>
+<tr><td data-label="取得する情報">日記のメンバーの関係（だれとだれが同じ日記にいるか）、日記の鍵、ノックとそのひとこと</td><td data-label="取得のしかた">利用者の操作</td><td data-label="利用目的">招かれた人だけが日記に入れるようにするため</td></tr>
+<tr><td data-label="取得する情報">しおり・設定・言語・日記とお知らせを最後に見た日時</td><td data-label="取得のしかた">利用者の操作</td><td data-label="利用目的">本アプリの機能のため。見た日時は、新しい記録の印を出すために使い、ほかのメンバーには見せません</td></tr>
+<tr><td data-label="取得する情報">ブロックの記録（相手のアカウントの ID・日時・そのときの相手の呼び名）</td><td data-label="取得のしかた">利用者の操作</td><td data-label="利用目的">ブロックした相手と同じ日記にならないようにするため。相手には知らせません</td></tr>
+<tr><td data-label="取得する情報">通報の記録（通報した人と通報された人のアカウントの ID・理由・くわしい内容・通報された内容の写し）</td><td data-label="取得のしかた">利用者の操作</td><td data-label="利用目的">不適切な内容に対応するため</td></tr>
+<tr><td data-label="取得する情報">規約に同意した日時と版</td><td data-label="取得のしかた">はじめて使うとき</td><td data-label="利用目的">同意を確かめるため</td></tr>
+<tr><td data-label="取得する情報">購入の記録（Apple の署名が付いた取引の情報・購入の ID・商品・期限・状態と、購入とアカウントを結び付けるためにアカウントの ID から作る番号）</td><td data-label="取得のしかた">プレミアムを購入・更新・復元したとき</td><td data-label="利用目的">プレミアムの特典を使えるようにするため。クレジットカードなどの支払いの情報は、運営者には届きません</td></tr>
+<tr><td data-label="取得する情報">通知の宛先（Firebase のインストール ID・本アプリが作る端末の ID・言語・アプリの版・OS の種類）</td><td data-label="取得のしかた">ログインしたあと自動で</td><td data-label="利用目的">通知を届けるため</td></tr>
+<tr><td data-label="取得する情報">操作の記録（日記をつくった・ノックした・迎え入れた・書いた・プレミアムにした、の 5 つの操作の回数と、計測の仕組みが自動で記録するもの）</td><td data-label="取得のしかた">規約に同意したあと、ログインしているあいだ自動で</td><td data-label="利用目的">本アプリの改善のため。日記の名前や中身は送りません</td></tr>
+<tr><td data-label="取得する情報">不具合の記録（不具合の種類と起きた場所・端末の機種と状態・OS とアプリの版・インストール ID）</td><td data-label="取得のしかた">不具合が起きたとき自動で</td><td data-label="利用目的">不具合を調べて直すため</td></tr>
+<tr><td data-label="取得する情報">広告の表示の記録（広告の表示とタップ・端末の識別子・IP アドレスから割り出すおおよその地域・端末と動作の情報）</td><td data-label="取得のしかた">広告を表示するとき自動で</td><td data-label="利用目的">パーソナライズしない広告を表示するため</td></tr>
+<tr><td data-label="取得する情報">本物のアプリからの通信かどうかの証明</td><td data-label="取得のしかた">通信するとき自動で</td><td data-label="利用目的">不正な利用を防ぐため。証明そのものは保存しません</td></tr>
+<tr><td data-label="取得する情報">IP アドレスと通信の記録</td><td data-label="取得のしかた">通信するとき自動で</td><td data-label="利用目的">通信に応えるため、障害と不正な利用を調べるため</td></tr>
+<tr><td data-label="取得する情報">お問い合わせの内容とメールアドレス</td><td data-label="取得のしかた">お問い合わせのとき</td><td data-label="利用目的">お問い合わせに答えるため</td></tr>
+</tbody></table></div>
+<ul>
+  <li>端末の位置情報（GPS など）と、広告 ID（IDFA）は取得しません。トラッキングの許可も求めません</li>
+  <li>写真の位置情報（EXIF）と、動画に入っている位置・機種・撮影日時などは、端末の中で消してから送ります</li>
+  <li>連絡先（アドレス帳）は読みません</li>
+  <li>書きかけの下書きは端末の中だけに置き、運営者のサーバーには送りません</li>
+</ul>
+<h2 id="visible">ほかの利用者に見えるもの</h2>
+<ul>
+  <li><strong>同じ日記のメンバー</strong>: 名前・プロフィール画像・ニックネーム・インクの色と、その日記に書いたもの。あとから参加した人は、それまでのページもすべて読めます</li>
+  <li><strong>鍵を受け取った人</strong>: 日記の名前・表紙・鍵をくれた人のニックネームだけ。迎え入れられるまで、日記の中身とほかのメンバーは見えません。リンクのプレビューには、日記の名前を出しません</li>
+  <li><strong>ノックした日記のメンバー</strong>: ノックした人の名前・プロフィール画像・ニックネーム・ひとこと</li>
+  <li><strong>通知</strong>: 日記の名前・ニックネーム・本文の先頭が、ほかのメンバーの端末の通知に出ます。届く通知に日記の名前や本文を出したくないときは、設定の「通知に本文を表示」をオフにします（自分の端末に届く通知だけが変わります）</li>
+  <li><strong>プレミアム</strong>: プレミアムのメンバーがいる日記では、全員が一部の特典を使えます。だれが加入しているかは表示しませんが、2 人の日記では、相手が加入していると分かります</li>
+  <li><strong>消せない記録</strong>: だれがだれを迎え入れた・外した、だれが抜けた、などの記録は、そのときのニックネームと一緒に日記のページに残り、消せません。日記をつくった人のニックネームも同じです。日記から抜けたあとや、アカウントを削除したあとも残ります</li>
+</ul>
+<h2 id="secrecy">通信の秘密と、運営者が日記の中身を見るとき</h2>
+<p>運営者は、利用者どうしのやりとりを、電気通信事業法の「通信の秘密」として守ります。保存や通知などの処理は、サーバーのプログラムが自動で行います。</p>
+<p>運営者が日記の中身を見るのは、次のときです。どのときも、目的に必要な範囲だけを見ます。</p>
+<ul>
+  <li><strong>通報を受けたとき</strong>: 通報の記録（通報された内容の写しを含みます）と、通報された投稿・返信・メンバーだけを見ます。アプリから通報できない方からメールで報告を受けたときは、報告した方の同意を得てから、報告された対象だけを見ます</li>
+  <li><strong>運営の側の不具合で消えた日記を戻すとき</strong>: 戻す日記だけを見ます</li>
+  <li><strong>本人から自分の情報の開示などを求められたとき</strong>: 本人が書いたものと、本人の情報だけを見ます</li>
+  <li><strong>法令にもとづく求め（令状など）を受けたとき</strong>: 求められた範囲だけを見ます</li>
+</ul>
+<p>これらのときのほかに、好奇心や宣伝のために見ることはありません。</p>
+<h2 id="device">端末内に保存する情報</h2>
+<div class="table-wrap"><table class="stack">
+<thead><tr><th>保存するもの</th><th>用途</th><th>消えるとき</th></tr></thead>
+<tbody>
+<tr><td data-label="保存するもの">開いた日記の文章と、写真・動画の写し</td><td data-label="用途">電波がないときも読めるように、通信の量を減らすため</td><td data-label="消えるとき">ログアウト・アカウントの削除のとき</td></tr>
+<tr><td data-label="保存するもの">送る前の投稿（文章・写真・動画）</td><td data-label="用途">電波がないときに書いたものを、あとで送るため</td><td data-label="消えるとき">送り終えたとき、ログアウト・アカウントの削除のとき</td></tr>
+<tr><td data-label="保存するもの">書きかけの下書き</td><td data-label="用途">続きから書けるようにするため</td><td data-label="消えるとき">書き終えたとき、ログアウト・アカウントの削除のとき</td></tr>
+<tr><td data-label="保存するもの">ホーム画面ウィジェットに出すもの（日記の名前、選んだ日記の写真 1 枚・文章の先頭・書いた人の呼び名）</td><td data-label="用途">ウィジェットに表示するため。端末の外には送りません</td><td data-label="消えるとき">ログアウト・アカウントの削除のとき</td></tr>
+<tr><td data-label="保存するもの">アプリの状態（はじめて使うを終えたか・通知の許可を求めたか・言語の選択・レビューをお願いしたか など）</td><td data-label="用途">同じことを何度も聞かないため</td><td data-label="消えるとき">アプリを削除したとき</td></tr>
+<tr><td data-label="保存するもの">通知の宛先のための端末の ID、ログインの状態</td><td data-label="用途">通知を届けるため、ログインしたままにするため</td><td data-label="消えるとき">端末の ID は、アプリを削除しても端末のキーチェーンに残ります。ログインの状態も残りますが、入れ直したあと最初に開いたときにログアウトします</td></tr>
+<tr><td data-label="保存するもの">Firebase・Google Mobile Ads の仕組みが保存するもの（識別子・まだ送っていない記録・広告のキャッシュなど）</td><td data-label="用途">それぞれの仕組みの動作のため</td><td data-label="消えるとき">仕組みが決めた時期か、アプリを削除したとき</td></tr>
+</tbody></table></div>
+<ul>
+  <li><strong>端末のバックアップ</strong>: 日記の中身の写し・送る前の投稿・ウィジェットに出すものは、iCloud などの端末のバックアップに入れません。<strong>書きかけの下書き</strong>（自分が書いたものだけ）と<strong>アプリの状態</strong>は、端末のバックアップに入ります</li>
+  <li><strong>アプリロック</strong>: Face ID・Touch ID の確認は OS が行い、本アプリが受け取るのは「確認できたかどうか」だけです。顔や指紋の情報は、本アプリにも運営者にも渡りません</li>
+</ul>
+<h2 id="permissions">端末の権限の利用</h2>
+<p>本アプリが OS の許可を求めるのは、その機能を使うときだけです。許可しなくても、ほかの機能は使えます。</p>
+<ul>
+  <li><strong>通知</strong>: 新しい投稿・返信・ノックなどを知らせます。はじめて日記をつくったときか、ノックしたときに 1 回だけ求めます</li>
+  <li><strong>カメラ</strong>: 鍵の QR コードを読みとるときと、写真・動画・プロフィール画像を撮るときに使います。QR コードの読みとりは端末の中で行い、映像は送りません</li>
+  <li><strong>マイク</strong>: 動画を撮るときの音声に使います</li>
+  <li><strong>Face ID</strong>: アプリロックをオンにしたときに使います</li>
+</ul>
+<p>写真や動画を選ぶときは、OS の選ぶ画面を使います。本アプリに渡るのは選んだものだけで、写真ライブラリ全体への許可は求めません。</p>
+<h2 id="external">外部への情報送信について</h2>
+<p>本アプリは、次のサービスに利用者の情報を送ります（電気通信事業法の外部送信についての公表を兼ねています）。公表が必要かどうかの判断が分かれるサービスも、あわせて載せています。</p>
+<div class="table-wrap"><table class="stack">
+<thead><tr><th>サービス（送り先）</th><th>送る情報</th><th>運営者の目的</th><th>送り先の目的</th></tr></thead>
+<tbody>
+<tr><td data-label="サービス（送り先）">Firebase Authentication（Google）</td><td data-label="送る情報">ログインの情報・IP アドレス・端末とアプリの情報</td><td data-label="運営者の目的">ログインのため</td><td data-label="送り先の目的">ログインの処理と、不正な利用の防止</td></tr>
+<tr><td data-label="サービス（送り先）">Cloud Firestore・Cloud Storage・Cloud Functions（Google）</td><td data-label="送る情報">「取得する情報と利用目的」の表の情報（操作・不具合・広告の記録を除く）・IP アドレス</td><td data-label="運営者の目的">日記を保存し、メンバーに届けるため</td><td data-label="送り先の目的">運営者に代わって保存と処理を行うため</td></tr>
+<tr><td data-label="サービス（送り先）">Firebase Cloud Messaging（Google）と、Apple の通知のサービス</td><td data-label="送る情報">インストール ID・Apple の通知の宛先・端末とアプリの情報・日記と投稿の ID・ページの日付・通知の文（「通知に本文を表示」がオンのときは、日記の名前・ニックネーム・本文の先頭 100 文字まで）</td><td data-label="運営者の目的">通知を届けるため</td><td data-label="送り先の目的">通知の配信</td></tr>
+<tr><td data-label="サービス（送り先）">Firebase App Check（Google）と、Apple の App Attest</td><td data-label="送る情報">端末が作る証明・端末とアプリの情報</td><td data-label="運営者の目的">本物のアプリからの通信かを確かめるため</td><td data-label="送り先の目的">証明の確認</td></tr>
+<tr><td data-label="サービス（送り先）">Firebase Remote Config（Google）</td><td data-label="送る情報">インストール ID・国と言語・時間帯・OS とアプリの版・はじめて開いた日時</td><td data-label="運営者の目的">広告を出すかどうかの設定を受け取るため</td><td data-label="送り先の目的">設定の配信</td></tr>
+<tr><td data-label="サービス（送り先）">Firebase Crashlytics（Google）</td><td data-label="送る情報">不具合の種類と起きた場所・起きた日時・直前の操作の名前・端末の機種と状態・OS とアプリの版・インストール ID</td><td data-label="運営者の目的">不具合を調べて直すため</td><td data-label="送り先の目的">不具合の記録の集計と提供</td></tr>
+<tr><td data-label="サービス（送り先）">Google アナリティクス（Google）</td><td data-label="送る情報">5 つの操作（日記をつくった・ノックした・迎え入れた・書いた・プレミアムにした）の回数、はじめて開いたこと・使った時間・アプリと OS の更新・アプリが落ちたこと・アプリ内課金の商品と金額・広告の表示とタップ、端末の機種・OS とアプリの版・言語、計測のための ID とインストール ID、IP アドレスから割り出すおおよその地域</td><td data-label="運営者の目的">使われ方を知り、本アプリを改善するため</td><td data-label="送り先の目的">計測の提供と、Google のサービスの提供・維持・改善</td></tr>
+<tr><td data-label="サービス（送り先）">Google AdMob（Google）</td><td data-label="送る情報">端末の識別子（広告 ID を除く）・IP アドレスから割り出すおおよその地域・見た広告と操作・端末とアプリの情報・動作の速さと不具合の情報</td><td data-label="運営者の目的">パーソナライズしない広告を表示し、運営の費用にあてるため</td><td data-label="送り先の目的">広告の配信、同じ広告を出す回数の制限、表示の集計、不正な広告の防止、Google のサービスの改善</td></tr>
+<tr><td data-label="サービス（送り先）">App Store（Apple）</td><td data-label="送る情報">購入の情報と、アカウントの ID から作る番号</td><td data-label="運営者の目的">プレミアムの購入・復元・更新の確認のため</td><td data-label="送り先の目的">支払いの処理と購入の管理</td></tr>
+<tr><td data-label="サービス（送り先）">Apple でサインイン（Apple）・Google でログイン（Google）</td><td data-label="送る情報">ログインの情報・IP アドレス</td><td data-label="運営者の目的">ログインのため</td><td data-label="送り先の目的">本人の確認</td></tr>
+<tr><td data-label="サービス（送り先）">Firebase Hosting（Google。鍵のリンクのページ）</td><td data-label="送る情報">IP アドレス・ブラウザの情報・開いた URL（鍵を含みます）</td><td data-label="運営者の目的">アプリを入れていない人に、入れ方を案内するため</td><td data-label="送り先の目的">ページの配信と、不正な利用の防止</td></tr>
+<tr><td data-label="サービス（送り先）">GitHub Pages（GitHub。本ポリシーなどのページ）</td><td data-label="送る情報">IP アドレス・ブラウザの情報・開いた URL</td><td data-label="運営者の目的">本ポリシーやサポートのページを表示するため</td><td data-label="送り先の目的">ページの配信と、安全の確保</td></tr>
+</tbody></table></div>
+<ul>
+  <li><strong>日記の本文・写真・動画は、Crashlytics・Google アナリティクス・AdMob には送りません</strong>。不具合が OS や仕組みの内側で起きたときは、その仕組みが残した文が不具合の記録に入り、アカウントの ID や日記の ID が含まれることがまれにあります</li>
+  <li><strong>規約に同意する前から送るもの</strong>: ログイン（Firebase Authentication と、Apple でサインイン・Google でログイン）・アカウントがあるかの確認（Cloud Firestore）・App Check と App Attest・Crashlytics・Remote Config。本アプリを動かすために必要なため、はじめて開いたときから送ります。Google アナリティクスは同意のあとから、広告の仕組みは本棚か設定ではじめて広告を読み込むときから動かします</li>
+  <li><strong>広告について</strong>: 広告には、パーソナライズしない広告だけを使います。それでも Google は、広告を出す回数の制限と集計のために端末の識別子を使うことがあります。プレミアムに加入している方には広告を表示しません</li>
+  <li><strong>計測と個人の結び付き</strong>: 計測と不具合の記録に、アカウントの ID・名前・メールアドレスは付けません。ただし、記録に入るインストール ID は、通知の宛先として運営者のサーバーに保存する ID と同じものです。運営者は、この 2 つを突き合わせて利用者を探すことはしません</li>
+</ul>
+<p>送り先のプライバシーポリシーなどは、次のページにあります。</p>
+<ul>
+  <li>Google のプライバシーポリシー: <a href="https://policies.google.com/privacy?hl=ja">https://policies.google.com/privacy?hl=ja</a></li>
+  <li>Google のサービスを使用するサイトやアプリから収集した情報の Google による使用: <a href="https://policies.google.com/technologies/partner-sites?hl=ja">https://policies.google.com/technologies/partner-sites?hl=ja</a></li>
+  <li>Firebase のプライバシーとセキュリティ（英語）: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
+  <li>Apple のプライバシーポリシー: <a href="https://www.apple.com/jp/legal/privacy/">https://www.apple.com/jp/legal/privacy/</a></li>
+  <li>GitHub の一般プライバシー ステートメント: <a href="https://docs.github.com/ja/site-policy/privacy-policies/github-general-privacy-statement">https://docs.github.com/ja/site-policy/privacy-policies/github-general-privacy-statement</a></li>
+</ul>
+<h2 id="third-party">第三者への提供と、外国での取り扱い</h2>
+<p>取得した情報は、次の場合を除き、本人の同意なく第三者に提供しません。</p>
+<ul>
+  <li>法令にもとづく場合</li>
+  <li>人の生命・身体・財産を守るために必要で、本人の同意を得ることが難しい場合</li>
+  <li>「外部への情報送信について」に書いたサービスに送る場合</li>
+</ul>
+<p>日記などの情報は、本アプリの機能として、「ほかの利用者に見えるもの」に書いた範囲でほかの利用者に届きます。</p>
+<p>送り先の Google LLC・Apple Inc.・GitHub, Inc. は、アメリカ合衆国の事業者です。情報を保存・処理する場所は次のとおりです。</p>
+<div class="table-wrap"><table class="stack">
+<thead><tr><th>情報</th><th>保存・処理する場所</th></tr></thead>
+<tbody>
+<tr><td data-label="情報">日記・プロフィール・設定・購入の記録など（Cloud Firestore・Cloud Storage・Cloud Functions）</td><td data-label="保存・処理する場所">日本（東京）</td></tr>
+<tr><td data-label="情報">ログインの情報（Firebase Authentication）</td><td data-label="保存・処理する場所">アメリカ合衆国</td></tr>
+<tr><td data-label="情報">通知・不具合の記録・操作の記録・Remote Config・App Check・広告・鍵のリンクのページ</td><td data-label="保存・処理する場所">場所を選べません。Google の施設のある、どの国でも処理されることがあります</td></tr>
+</tbody></table></div>
+<p>アメリカ合衆国の個人情報の保護に関する制度は、個人情報保護委員会の調査のページ（<a href="https://www.ppc.go.jp/enforcement/infoprovision/laws/offshore_report_america/">https://www.ppc.go.jp/enforcement/infoprovision/laws/offshore_report_america/</a> ）をご覧ください。Google は、Firebase で預かる情報の扱いを、データ処理の条件（<a href="https://firebase.google.com/terms/data-processing-terms">https://firebase.google.com/terms/data-processing-terms</a> ）で定めています。</p>
+<h2 id="retention">保存期間</h2>
+<div class="table-wrap"><table class="stack">
+<thead><tr><th>情報</th><th>保存期間</th></tr></thead>
+<tbody>
+<tr><td data-label="情報">アカウント・名前・プロフィール画像・生まれた年・設定・しおり・日記とお知らせを最後に見た日時・ブロックの記録・購入の記録・規約に同意した日時と版</td><td data-label="保存期間">アカウントを削除するまで（しおりは、日記から抜けたときにも消します。ブロックの記録は、解除したときと、相手がアカウントを削除したときにも消します）</td></tr>
+<tr><td data-label="情報">日記に書いたもの（投稿・返信・リアクションと、貼った写真・動画）</td><td data-label="保存期間">自分で消すまで。日記から抜けるときに「書いたものを消す」を選ぶか、アカウントを削除したときも消します。最後の 1 人が抜けると、日記ごと消します</td></tr>
+<tr><td data-label="情報">日記の名前・表紙（自分が選んだ写真も）・紙と、日記のページの記録、日記をつくった人のニックネーム</td><td data-label="保存期間">日記がなくなるまで（選んだ人や記録にある人が、日記から抜けたりアカウントを削除したりしても残ります）</td></tr>
+<tr><td data-label="情報">はじめて使う手続きを途中でやめた方・13 歳未満のため利用できなかった方の、ログインの情報とプロフィール画像</td><td data-label="保存期間">最後に使ってからおよそ 8 日</td></tr>
+<tr><td data-label="情報">ノック</td><td data-label="保存期間">終わってからおよそ 30 日（返事のないノックは 7 日で取り消します）</td></tr>
+<tr><td data-label="情報">日記の鍵</td><td data-label="保存期間">期限が切れてからおよそ 30 日（最後の鍵をつくった人のアカウントの ID は、鍵がつくり直されるか、日記がなくなるまで）</td></tr>
+<tr><td data-label="情報">通報の記録</td><td data-label="保存期間">受けてから 180 日。法令にもとづく求めがあったときは、その対象を、求められた期間に限り、この期限をこえて残すことがあります</td></tr>
+<tr><td data-label="情報">通知の宛先</td><td data-label="保存期間">ログアウトするまで。使わなくなった端末の分は、最後に登録してから 270 日</td></tr>
+<tr><td data-label="情報">送る通知の計画</td><td data-label="保存期間">送ってから 7 日</td></tr>
+<tr><td data-label="情報">サーバーの記録（アカウントの ID・日記などの ID・理由の番号・IP アドレス。日記の中身は入れません）</td><td data-label="保存期間">30 日</td></tr>
+<tr><td data-label="情報">サーバーのバックアップ</td><td data-label="保存期間">消してから最長 7 日（プロフィール画像・日記・購入の記録など）</td></tr>
+<tr><td data-label="情報">Google が持つ、ログインと通信の記録</td><td data-label="保存期間">ログインの情報は、アカウントを消してから 180 日以内にバックアップからも消えます。IP アドレスは、ログインの分が数週間、鍵のリンクのページの分が数か月です</td></tr>
+<tr><td data-label="情報">操作の記録（Google アナリティクス）</td><td data-label="保存期間">2 か月（1 件ごとの記録。回数などの集計は残ります）</td></tr>
+<tr><td data-label="情報">不具合の記録（Firebase Crashlytics）</td><td data-label="保存期間">90 日（そのあと、Google が順に消します）</td></tr>
+<tr><td data-label="情報">お問い合わせのメールと、その対応の記録</td><td data-label="保存期間">対応を終えてから 1 年（不適切な内容の報告についてのものは 180 日）</td></tr>
+</tbody></table></div>
+<p>期限を過ぎた情報は順に消すため、実際に消えるまで 1 日ほどかかることがあります。不具合などで消す処理が止まったときは、直すまで延びることがあります。</p>
+<h2 id="security">安全管理措置</h2>
+<p>運営者は、取得した情報の漏えい・滅失・毀損を防ぐため、次の措置を行います。</p>
+<ul>
+  <li>通信は HTTPS で暗号化し、App Check で、本物のアプリからの通信だけをサーバーで受け付けます</li>
+  <li>サーバーの決まり（セキュリティルール）で、日記はメンバーだけが、設定やしおりなどは本人だけが読めるようにします。通報・購入・鍵の記録は、サーバーの処理だけが書きます</li>
+  <li>本番の情報を管理の画面で扱えるのは、運営者だけです。見る範囲は「通信の秘密と、運営者が日記の中身を見るとき」のとおりに限ります</li>
+  <li>サーバーの記録に、日記の本文・名前・メールアドレス・購入の ID・鍵を書きません</li>
+  <li>運営者の仕組みでは、ほかの人が書いた日記の中身を、端末のバックアップに残しません</li>
+</ul>
+<p>漏えいなどが起きたときは、法令に従って、関係する役所への報告と、本人への通知を行います。</p>
+<h2 id="deletion">情報の削除</h2>
+<ul>
+  <li><strong>投稿・返信・リアクション</strong>: いつでも自分で消せます</li>
+  <li><strong>日記から抜けるとき</strong>: 「書いたものを消す」を選ぶと、その日記に自分が書いたものをすべて消します</li>
+  <li><strong>アカウント</strong>: アプリの「アカウント」の「アカウントを削除」から、いつでも削除できます。アプリを使えないときは、<a href="/sharekky/account-deletion/">アカウント削除のリクエスト</a>をご覧ください。消えるものと残るものも、そのページに書いています</li>
+  <li><strong>アプリを端末から削除しただけでは、アカウントとサーバーの情報は消えません</strong></li>
+</ul>
+<h2 id="requests">開示・訂正・利用停止等の請求</h2>
+<p>利用者は、運営者が持っている自分の情報について、利用目的の通知、開示、訂正・追加・削除、利用の停止・消去、第三者への提供の停止を請求できます。手数料はかかりません。請求は、下のお問い合わせ先までメールでご連絡ください。</p>
+<ul>
+  <li><strong>ご本人の確かめ方</strong>: 運営者がお知らせする名前の日記を、アプリで新しくつくっていただきます。アプリを使えないときは、アカウントに登録されているメールアドレス（Google でログインしていた場合）に確認のメールを送ります。どちらもできないときは、請求に応じられないことがあります</li>
+  <li><strong>お渡しするもの</strong>: 本人が書いたものと、本人の情報です。ほかの方が書いたもの・写真は含みません。ほかの方の権利や利益を害するおそれがあるときなど、法令で認められる場合は、全部または一部をお答えしないことがあります</li>
+  <li>確かめたあと、遅滞なく対応します</li>
+</ul>
+<h2 id="children">子どものプライバシー</h2>
+<p>本アプリは、13 歳以上の方を対象としています。はじめて使うときに生まれた年を確かめ、13 歳未満の方は利用できません。13 歳未満の方の情報が取得されたことに保護者の方が気付いた場合は、下のお問い合わせ先までご連絡ください。確認のうえ削除します。</p>
+<h2 id="changes">本ポリシーの変更</h2>
+<p>本ポリシーを変えるときは、このページの内容を更新し、最終更新日を改めます。重要な変更は、効力が発生する日より前に、このページとアプリの更新情報でお知らせします。</p>
+<h2 id="operator">運営者・お問い合わせ</h2>
+<p>運営者: ryozowski（個人）</p>
+<p>運営者の氏名・住所は、ご請求があれば遅滞なくお知らせします。本ポリシーと本アプリについてのお問い合わせは、件名に「シェアッキー」と入れて、次のメールアドレスまでご連絡ください。</p>
+<p><a href="mailto:pontapon.support@gmail.com">pontapon.support@gmail.com</a></p>
+</article>
+</main>
+<footer>
+  <div class="links"><a href="/sharekky/">サポート</a><a href="/sharekky/terms/">利用規約</a><a href="/sharekky/privacy/">プライバシーポリシー</a><a href="/sharekky/account-deletion/">アカウント削除</a><a href="/sharekky/tokushoho/">特定商取引法に基づく表記</a><a href="mailto:pontapon.support@gmail.com">pontapon.support@gmail.com</a></div>
+  <div>© 2026 ryozowski · シェアッキー（Sharekky）</div>
+</footer>
+</body>
+</html>

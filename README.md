@@ -32,6 +32,17 @@
 │   ├── terms/            利用規約
 │   ├── account-deletion/ アカウント削除のリクエスト
 │   └── tokushoho/        特定商取引法に基づく表記（星空プレミアムの販売）
+├── sharekky/             シェアッキー（Sharekky）。/style.css は使わず site.css で完結（ダーク / ライト両対応。端末の設定に従う）
+│   ├── index.html        サポートページ（日本語）。en.html が英語。上に、本が開いてめくれるアプリの紹介
+│   ├── site.css          シェアッキーのページ共通のスタイル（アプリのデザイントークンの色）
+│   ├── site.js           紹介の本の動き・よくある質問の絞り込み（サポートページだけ。保存も通信もしない）
+│   ├── icon.png          アプリのアイコン
+│   ├── img/              紹介の本の絵（アプリのモックの架空の見本）
+│   ├── fonts/            見出しと紹介の本の書体（使う字だけ。SIL OFL 1.1。アプリ本体の tool/public_pages/subset_fonts.mjs で作る）
+│   ├── privacy/          プライバシーポリシー（index.html = 日本語 / en.html = 英語。以下同じ）
+│   ├── terms/            利用規約
+│   ├── account-deletion/ アカウント削除のリクエスト
+│   └── tokushoho/        特定商取引法に基づく表記（プレミアムの販売）
 └── nisedenwa/            偽電話（Fake Call）
     ├── index.html        サポートページ
     ├── site.css          使い方・よくある質問・サポートのページ用（/style.css に重ねる）
@@ -89,6 +100,19 @@ Android は既定のブラウザ）。日本語は `…/guide/`、それ以外�
 それ以外の言語なら `…/en.html` を開く。
 パスを変えるとアプリから開けなくなり、それはストアの更新なしには直せない。
 
+### シェアッキー（Sharekky）
+
+| 用途 | URL |
+| --- | --- |
+| サポート URL（App Store 必須） | https://ryozowski.github.io/sharekky/ |
+| プライバシーポリシー（両ストア必須。英語ローカライズは en.html） | https://ryozowski.github.io/sharekky/privacy/ |
+| 利用規約 | https://ryozowski.github.io/sharekky/terms/ |
+| アカウント削除（Google Play のデータセーフティ） | https://ryozowski.github.io/sharekky/account-deletion/ |
+| 特定商取引法に基づく表記 | https://ryozowski.github.io/sharekky/tokushoho/ |
+
+シェアッキーは、これらのページ（日英とも）と、ページの中の節 `#faq`・`#contact`（サポート）・`#external`（プライバシーポリシー）を
+アプリから開く。節の名前（`id`）も、パスと同じように変えない。
+
 **これらの URL はストアの掲載情報から参照されている。パスを変えたりファイルを消したりしない。**
 変更が必要な場合は、先にストア側の登録内容を更新すること。
 
@@ -145,6 +169,12 @@ JavaScript を無効にしているため、アプリの外観の設定に合わ
 プライバシーポリシー・利用規約・アカウント削除・特定商取引法に基づく表記の正本は、アプリ本体の `docs/legal/`（日英）にある。
 **正本を直してから、このリポジトリの HTML を作り直す**（直接ここだけを直さない）。サポートページ（`janken-star/index.html`・`en.html`）は
 正本を持たず、アプリ本体の `docs/spec.md` の事実から作る。
+
+### シェアッキー
+
+プライバシーポリシー・利用規約・アカウント削除・特定商取引法に基づく表記の正本は、アプリ本体の `docs/legal/`（日英）にある。
+**正本を直してから、このリポジトリの HTML を作り直す**（直接ここだけを直さない）。サポートページ（`sharekky/index.html`・`en.html`）は
+正本を持たず、アプリ本体の `docs/spec.md` の事実から作る。見出しか紹介の本の文を変えたら、書体も作り直す（足りない字だけ違う書体になる）。
 
 ### 偽電話
 
