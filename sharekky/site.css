@@ -74,6 +74,9 @@ main.narrow { max-width: 800px; padding-top: 28px; }
 html[lang=ja] .hero h1 { font-size: clamp(20px, calc((100vw - 40px) / 13.7), 46px); }
 .ph { display: inline-block; }
 .hero .lead { font-size: 17px; max-width: 34em; }
+.store { margin: 0 0 10px; }
+.store a { display: inline-block; padding: 4px 0; }
+.store img { display: block; height: 48px; width: auto; }
 .soon { margin: 0 0 22px; font-size: 15px; color: var(--ink-2); }
 .soon b { color: var(--ink); font-weight: 600; }
 .ways { display: flex; flex-wrap: wrap; gap: 10px; }

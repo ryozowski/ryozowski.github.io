@@ -9,8 +9,8 @@
 ```
 .
 ├── index.html            アプリ一覧（日本語）。en.html が英語
-├── home.css              アプリ一覧のスタイル（ダーク / ライト両対応）。/style.css は使わない
-├── home.js               アプリ一覧のテーマ切替（選んだテーマは localStorage に残す）
+├── home.css              アプリ一覧のスタイル（既定は明るいライト。ダークはボタンで選んだときだけ）。/style.css は使わない
+├── home.js               アプリ一覧のテーマ切替（ダークを選んだときだけ localStorage に残す）
 ├── style.css             偽電話のページの共通スタイル（ダーク / ライト両対応）
 ├── .nojekyll             Jekyll のビルドを抑止する
 ├── multilap/             マルチラップ計測（MultiLap）。/style.css は使わず site.css で完結
@@ -37,7 +37,7 @@
 │   ├── site.css          シェアッキーのページ共通のスタイル（アプリのデザイントークンの色）
 │   ├── site.js           紹介の本の動き・よくある質問の絞り込み（サポートページだけ。保存も通信もしない）
 │   ├── icon.png          アプリのアイコン
-│   ├── img/              紹介の本の絵（アプリのモックの架空の見本）
+│   ├── img/              紹介の本の絵（アプリのモックの架空の見本）と App Store のバッジ（Apple の公式の素材。色は fill の属性で付ける）
 │   ├── fonts/            見出しと紹介の本の書体（使う字だけ。SIL OFL 1.1。アプリ本体の tool/public_pages/subset_fonts.mjs で作る）
 │   ├── privacy/          プライバシーポリシー（index.html = 日本語 / en.html = 英語。以下同じ）
 │   ├── terms/            利用規約

@@ -1,7 +1,7 @@
 /*
  * トップページ（/ と /en.html）のテーマ切り替え。<head> で同期的に読み込み、描画前に色を決める。
- * 訪問者がボタンで選んだ値（ライト / ダーク）は localStorage に残す。「端末の設定に合わせる」を
- * 選ぶと保存を消す。JavaScript が無い場合はボタンを出さず、端末の設定に従う。
+ * 既定はライト。訪問者がダークを選んだときだけ localStorage に残し、ライトに戻すと保存を消す。
+ * JavaScript が無い場合はボタンを出さず、ライトのまま。
  */
 (function () {
   "use strict";
@@ -14,7 +14,7 @@
   function read() {
     try {
       var v = localStorage.getItem(KEY);
-      return v === "light" || v === "dark" ? v : null;
+      return v === "dark" ? v : null;
     } catch (e) { return null; }
   }
   function write(v) {
@@ -24,23 +24,19 @@
     } catch (e) { /* 保存できない環境でも、このページの表示だけは切り替える */ }
   }
   // ブラウザのアドレスバーの色（<meta name="theme-color">）も、選んだテーマに合わせる。
-  // 「端末の設定に合わせる」では、media 属性どおり（ダーク / ライトそれぞれの色）に戻す。
-  var BAR = { dark: "#0b1220", light: "#e9eff7" };
+  var BAR = { dark: "#0b1220", light: "#fff8ee" };
   function apply(v) {
     if (v) root.setAttribute("data-theme", v);
     else root.removeAttribute("data-theme");
-    var metas = document.querySelectorAll('meta[name="theme-color"]');
-    for (var i = 0; i < metas.length; i++) {
-      var own = /dark/.test(metas[i].media) ? "dark" : "light";
-      metas[i].content = BAR[v || own];
-    }
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.content = BAR[v || "light"];
   }
 
   apply(read());
 
   var LABEL = {
-    ja: { auto: "テーマ: 端末の設定に合わせる", light: "テーマ: ライト", dark: "テーマ: ダーク" },
-    en: { auto: "Theme: match device", light: "Theme: light", dark: "Theme: dark" },
+    ja: { light: "テーマ: ライト（押すとダーク）", dark: "テーマ: ダーク（押すとライト）" },
+    en: { light: "Theme: light (tap for dark)", dark: "Theme: dark (tap for light)" },
   };
   var lang = (root.lang || "ja").slice(0, 2) === "ja" ? "ja" : "en";
 
@@ -48,14 +44,13 @@
     var btn = document.querySelector(".theme-btn");
     if (!btn) return;
     function sync() {
-      var mode = root.getAttribute("data-theme") || "auto";
+      var mode = root.getAttribute("data-theme") || "light";
       btn.setAttribute("data-mode", mode);
       btn.setAttribute("aria-label", LABEL[lang][mode]);
       btn.title = LABEL[lang][mode];
     }
     btn.addEventListener("click", function () {
-      var mode = root.getAttribute("data-theme") || "auto";
-      var next = mode === "auto" ? "light" : mode === "light" ? "dark" : null;
+      var next = root.getAttribute("data-theme") === "dark" ? null : "dark";
       write(next);
       apply(next);
       sync();

@@ -2,18 +2,52 @@
  * トップページ（/ と /en.html）専用のスタイル。/style.css には重ねず、これだけで完結する。
  * /style.css は偽電話のアプリ内 WebView が読み込むため、トップページの見た目はここで変える。
  *
- * テーマの優先順位: <html data-theme>（home.js が付ける。訪問者がボタンで選んだ値）> 端末の設定。
- * 色を変えるときは、ダーク（:root）とライトの 2 箇所（prefers-color-scheme / data-theme）を同じ値にする。
+ * 既定は明るいライト（端末の設定には従わない）。ダークは、訪問者がボタンで選んだとき（<html data-theme="dark">。
+ * home.js が付ける）だけ。
  */
 
-/* ---- 色: ダーク（既定） ---- */
+/* ---- 色: ライト（既定。端末がダークでも、明るい見た目にする） ---- */
 :root {
+  color-scheme: light;
+  --show-light: inline;
+  --show-dark: none;
+  --bg1: #fff8ee;
+  --bg2: #eef6ff;
+  --blob: 0.6;
+  --b1: #ffcca6;
+  --b2: #a8e2ff;
+  --b3: #ffe6a0;
+  --b4: #b6efd0;
+  --glass: rgba(255, 255, 255, 0.74);
+  --glass2: rgba(255, 255, 255, 0.94);
+  --line: rgba(60, 50, 40, 0.09);
+  --line2: rgba(60, 50, 40, 0.18);
+  --tx: #1f2a3d;
+  --tx2: #5b6473;
+  --link: #2468ad;
+  --ok: #17995a;
+  --shadow: 0 16px 36px rgba(140, 100, 60, 0.11);
+  --inhi: inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  --icon-shadow: 0 10px 24px rgba(110, 80, 50, 0.18);
+  --grad: linear-gradient(100deg, #ff7a59 0%, #ffad3b 45%, #3a96e4 100%);
+
+  --brand: #3a8ad6;
+  --font: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Hiragino Sans",
+    "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", "Segoe UI", Roboto, sans-serif;
+}
+
+/* ---- 色: ダーク（訪問者がボタンで選んだときだけ） ---- */
+:root[data-theme="dark"] {
   color-scheme: dark;
   --show-light: none;
   --show-dark: inline;
   --bg1: #0b1220;
   --bg2: #101b2e;
   --blob: 0.45;
+  --b1: #2e5f9e;
+  --b2: #2fa8c4;
+  --b3: #1c3a6b;
+  --b4: #1f7a4a;
   --glass: rgba(255, 255, 255, 0.07);
   --glass2: rgba(255, 255, 255, 0.12);
   --line: rgba(255, 255, 255, 0.14);
@@ -26,53 +60,8 @@
   --inhi: inset 0 1px 0 rgba(255, 255, 255, 0.1);
   --icon-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
 
+  --grad: linear-gradient(100deg, #30d158 0%, #3fd8e9 45%, #4a90d9 100%);
   --brand: #4a90d9;
-  --font: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Hiragino Sans",
-    "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", "Segoe UI", Roboto, sans-serif;
-}
-
-/* ---- 色: ライト（端末の設定） ---- */
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme="dark"]) {
-    color-scheme: light;
-    --show-light: inline;
-    --show-dark: none;
-    --bg1: #e9eff7;
-    --bg2: #f6f9fd;
-    --blob: 0.28;
-    --glass: rgba(255, 255, 255, 0.62);
-    --glass2: rgba(255, 255, 255, 0.85);
-    --line: rgba(22, 35, 58, 0.1);
-    --line2: rgba(22, 35, 58, 0.2);
-    --tx: #16233a;
-    --tx2: #47535f;
-    --link: #2a649f;
-    --ok: #16833a;
-    --shadow: 0 14px 30px rgba(30, 50, 80, 0.14);
-    --inhi: inset 0 1px 0 rgba(255, 255, 255, 0.75);
-    --icon-shadow: 0 12px 26px rgba(30, 50, 80, 0.22);
-  }
-}
-
-/* ---- 色: ライト（訪問者の指定） ---- */
-:root[data-theme="light"] {
-  color-scheme: light;
-  --show-light: inline;
-  --show-dark: none;
-  --bg1: #e9eff7;
-  --bg2: #f6f9fd;
-  --blob: 0.28;
-  --glass: rgba(255, 255, 255, 0.62);
-  --glass2: rgba(255, 255, 255, 0.85);
-  --line: rgba(22, 35, 58, 0.1);
-  --line2: rgba(22, 35, 58, 0.2);
-  --tx: #16233a;
-  --tx2: #47535f;
-  --link: #2a649f;
-  --ok: #16833a;
-  --shadow: 0 14px 30px rgba(30, 50, 80, 0.14);
-  --inhi: inset 0 1px 0 rgba(255, 255, 255, 0.75);
-  --icon-shadow: 0 12px 26px rgba(30, 50, 80, 0.22);
 }
 
 /* ---- 基本 ---- */
@@ -111,10 +100,10 @@ button { font-family: inherit; }
 
 .aurora { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
 .aurora i { position: absolute; border-radius: 50%; filter: blur(90px); opacity: var(--blob); }
-.aurora i:nth-child(1) { width: 520px; height: 520px; background: #2e5f9e; top: -160px; left: -160px; animation: drift1 28s ease-in-out infinite alternate; }
-.aurora i:nth-child(2) { width: 460px; height: 460px; background: #2fa8c4; top: 28vh; right: -200px; animation: drift2 34s ease-in-out infinite alternate; }
-.aurora i:nth-child(3) { width: 420px; height: 420px; background: #1c3a6b; bottom: -180px; left: 20vw; animation: drift3 40s ease-in-out infinite alternate; }
-.aurora i:nth-child(4) { width: 280px; height: 280px; background: #30d158; top: 60vh; left: -120px; opacity: calc(var(--blob) * 0.35); animation: drift2 46s ease-in-out infinite alternate-reverse; }
+.aurora i:nth-child(1) { width: 520px; height: 520px; background: var(--b1); top: -160px; left: -160px; animation: drift1 28s ease-in-out infinite alternate; }
+.aurora i:nth-child(2) { width: 460px; height: 460px; background: var(--b2); top: 28vh; right: -200px; animation: drift2 34s ease-in-out infinite alternate; }
+.aurora i:nth-child(3) { width: 420px; height: 420px; background: var(--b3); bottom: -180px; left: 20vw; animation: drift3 40s ease-in-out infinite alternate; }
+.aurora i:nth-child(4) { width: 280px; height: 280px; background: var(--b4); top: 60vh; left: -120px; opacity: calc(var(--blob) * 0.7); animation: drift2 46s ease-in-out infinite alternate-reverse; }
 @keyframes drift1 { to { transform: translate(80px, 60px) scale(1.15); } }
 @keyframes drift2 { to { transform: translate(-70px, -80px) scale(1.1); } }
 @keyframes drift3 { to { transform: translate(60px, -50px); } }
@@ -144,7 +133,7 @@ button { font-family: inherit; }
 .brand .dot {
   width: 10px; height: 10px; border-radius: 50%;
   background: linear-gradient(135deg, var(--ok), var(--brand));
-  box-shadow: 0 0 12px rgba(74, 144, 217, 0.7);
+  box-shadow: 0 0 12px color-mix(in srgb, var(--brand) 60%, transparent);
 }
 .tools { display: flex; gap: 6px; margin-left: auto; }
 .tool {
@@ -155,9 +144,9 @@ button { font-family: inherit; }
 }
 .tool:hover { background: var(--glass2); }
 .tool svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
-.theme-btn .t-auto, .theme-btn .t-light, .theme-btn .t-dark { display: none; }
-.theme-btn[data-mode="auto"] .t-auto, .theme-btn[data-mode="light"] .t-light, .theme-btn[data-mode="dark"] .t-dark { display: block; }
-/* JavaScript が無いとテーマを切り替えられないため、ボタンを出さない（端末の設定に従う） */
+.theme-btn .t-light, .theme-btn .t-dark { display: none; }
+.theme-btn[data-mode="light"] .t-light, .theme-btn[data-mode="dark"] .t-dark { display: block; }
+/* JavaScript が無いとテーマを切り替えられないため、ボタンを出さない（ライトのまま） */
 .theme-btn { display: none; }
 .js .theme-btn { display: inline-flex; }
 
@@ -172,7 +161,7 @@ h3 { font-size: 20px; margin: 0; font-weight: 850; }
 p { margin: 0 0 12px; }
 
 .grad {
-  background: linear-gradient(100deg, var(--ok) 0%, #3fd8e9 45%, var(--brand) 100%);
+  background: var(--grad);
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
 
