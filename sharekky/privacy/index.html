@@ -26,7 +26,7 @@
 <main class="narrow">
 <article class="doc">
 <h1>プライバシー<wbr>ポリシー</h1>
-<p class="meta">最終更新日: 2026 年 12 月 20 日</p>
+<p class="meta">最終更新日: 2026 年 12 月 30 日</p>
 <nav class="toc" aria-label="目次"><b>目次</b><ol><li><a href="#policy">基本方針</a></li><li><a href="#collect">取得する情報と利用目的</a></li><li><a href="#visible">ほかの利用者に見えるもの</a></li><li><a href="#secrecy">通信の秘密と、運営者が日記の中身を見るとき</a></li><li><a href="#device">端末内に保存する情報</a></li><li><a href="#permissions">端末の権限の利用</a></li><li><a href="#external">外部への情報送信について</a></li><li><a href="#third-party">第三者への提供と、外国での取り扱い</a></li><li><a href="#retention">保存期間</a></li><li><a href="#security">安全管理措置</a></li><li><a href="#deletion">情報の削除</a></li><li><a href="#requests">開示・訂正・利用停止等の請求</a></li><li><a href="#children">子どものプライバシー</a></li><li><a href="#changes">本ポリシーの変更</a></li><li><a href="#operator">運営者・お問い合わせ</a></li></ol></nav>
 
 <h2 id="policy">基本方針</h2>
@@ -42,7 +42,7 @@
 <div class="table-wrap"><table class="stack">
 <thead><tr><th>取得する情報</th><th>取得のしかた</th><th>利用目的</th></tr></thead>
 <tbody>
-<tr><td data-label="取得する情報">ログインの情報（Apple・Google のアカウントの識別子。Google でログインしたときは、Google から届くメールアドレス・表示名・プロフィール写真の URL も）</td><td data-label="取得のしかた">ログインしたとき</td><td data-label="利用目的">アカウントをつくり、本人のものだと確かめるため。Google の表示名と写真は、本アプリの画面では使いません。Apple には、名前とメールアドレスを求めていません</td></tr>
+<tr><td data-label="取得する情報">ログインの情報（Apple・Google のアカウントの識別子。Google でログインしたときは、Google から届くメールアドレス・表示名・プロフィール写真の URL も。メールアドレスとパスワードで登録したときは、そのメールアドレスとパスワード）</td><td data-label="取得のしかた">ログインしたとき</td><td data-label="利用目的">アカウントをつくり、本人のものだと確かめるため。メールアドレスで登録した方には、確認とパスワードの再設定のメールを送ります。Google の表示名と写真は、本アプリの画面では使いません。Apple には、名前とメールアドレスを求めていません</td></tr>
 <tr><td data-label="取得する情報">名前・プロフィール画像・日記ごとのニックネームとインクの色</td><td data-label="取得のしかた">利用者の入力</td><td data-label="利用目的">日記のメンバーに、だれが書いたかを示すため</td></tr>
 <tr><td data-label="取得する情報">生まれた年</td><td data-label="取得のしかた">利用者の入力</td><td data-label="利用目的">13 歳以上かどうかを確かめるため。ほかの利用者には表示しません</td></tr>
 <tr><td data-label="取得する情報">日記の中身（文章・写真・動画・返信・リアクション、日記の名前・表紙・紙、書いた日時）</td><td data-label="取得のしかた">利用者の入力</td><td data-label="利用目的">日記を保存し、同じ日記のメンバーに届けるため</td></tr>
@@ -62,6 +62,8 @@
 </tbody></table></div>
 <ul>
   <li>端末の位置情報（GPS など）と、広告 ID（IDFA）は取得しません。トラッキングの許可も求めません</li>
+  <li><strong>パスワード</strong>: 入れたパスワードは Google の Firebase Authentication に送り、そこで、元に戻せない形に変えて保存します。運営者は、元のパスワードを見ることも、持つこともしません。端末のパスワードの機能（iCloud キーチェーンなど）に保存するかどうかは、利用者が選びます</li>
+  <li><strong>覚えのないメールが届いたとき</strong>: ほかの方が、登録や再設定のときにあなたのメールアドレスを入れると、そのアドレスにメールが届きます。覚えがないときは、何もしないでください。確認されなかった登録は、「保存期間」のとおりに消えます</li>
   <li>写真の位置情報（EXIF）と、動画に入っている位置・機種・撮影日時などは、端末の中で消してから送ります</li>
   <li>連絡先（アドレス帳）は読みません</li>
   <li>書きかけの下書きは端末の中だけに置き、運営者のサーバーには送りません</li>
@@ -90,8 +92,8 @@
 <thead><tr><th>保存するもの</th><th>用途</th><th>消えるとき</th></tr></thead>
 <tbody>
 <tr><td data-label="保存するもの">開いた日記の文章と、写真・動画の写し</td><td data-label="用途">電波がないときも読めるように、通信の量を減らすため</td><td data-label="消えるとき">ログアウト・アカウントの削除のとき</td></tr>
-<tr><td data-label="保存するもの">送る前の投稿（文章・写真・動画）</td><td data-label="用途">電波がないときに書いたものを、あとで送るため</td><td data-label="消えるとき">送り終えたとき、ログアウト・アカウントの削除のとき</td></tr>
-<tr><td data-label="保存するもの">書きかけの下書き</td><td data-label="用途">続きから書けるようにするため</td><td data-label="消えるとき">書き終えたとき、ログアウト・アカウントの削除のとき</td></tr>
+<tr><td data-label="保存するもの">送る前の投稿（文章・写真・動画）</td><td data-label="用途">電波がないときに書いたものを、あとで送るため</td><td data-label="消えるとき">送り終えたとき、ログアウト・アカウントの削除のとき（ログアウトをせずにログインが外れたときのことは、下に書いています）</td></tr>
+<tr><td data-label="保存するもの">書きかけの下書き</td><td data-label="用途">続きから書けるようにするため</td><td data-label="消えるとき">書き終えたとき、ログアウト・アカウントの削除のとき（ログアウトをせずにログインが外れたときのことは、下に書いています）</td></tr>
 <tr><td data-label="保存するもの">ホーム画面ウィジェットに出すもの（日記の名前、選んだ日記の写真 1 枚・文章の先頭・書いた人の呼び名）</td><td data-label="用途">ウィジェットに表示するため。端末の外には送りません</td><td data-label="消えるとき">ログアウト・アカウントの削除のとき</td></tr>
 <tr><td data-label="保存するもの">アプリの状態（はじめて使うを終えたか・通知の許可を求めたか・言語の選択・レビューをお願いしたか など）</td><td data-label="用途">同じことを何度も聞かないため</td><td data-label="消えるとき">アプリを削除したとき</td></tr>
 <tr><td data-label="保存するもの">通知の宛先のための端末の ID、ログインの状態</td><td data-label="用途">通知を届けるため、ログインしたままにするため</td><td data-label="消えるとき">端末の ID は、アプリを削除しても端末のキーチェーンに残ります。ログインの状態も残りますが、入れ直したあと最初に開いたときにログアウトします</td></tr>
@@ -99,6 +101,7 @@
 </tbody></table></div>
 <ul>
   <li><strong>端末のバックアップ</strong>: 日記の中身の写し・送る前の投稿・ウィジェットに出すものは、iCloud などの端末のバックアップに入れません。<strong>書きかけの下書き</strong>（自分が書いたものだけ）と<strong>アプリの状態</strong>は、端末のバックアップに入ります</li>
+  <li><strong>ログアウトをせずにログインが外れたとき</strong>: パスワードの再設定や変更をしたとき、運営者が利用を止めたときなどは、ログアウトをしなくてもログインが外れることがあります。このとき、書きかけの下書きと送る前の投稿は、続きから使えるように端末に残します（だれにも見せず、送りません）。同じ方がログインし直すとまた使え、別の方がログインすると消えます。だれもログインしないまま 30 日を過ぎたときは、そのあとはじめてアプリを開いたときに消えます。アカウントをほかの端末で削除したときも、同じように残ることがあります</li>
   <li><strong>アプリロック</strong>: Face ID・Touch ID・端末のパスコードの確認は OS が行い、本アプリが受け取るのは「確認できたかどうか」だけです。顔や指紋の情報とパスコードは、本アプリにも運営者にも渡りません</li>
 </ul>
 <h2 id="permissions">端末の<wbr>権限の<wbr>利用</h2>
@@ -115,7 +118,8 @@
 <div class="table-wrap"><table class="stack">
 <thead><tr><th>サービス（送り先）</th><th>送る情報</th><th>運営者の目的</th><th>送り先の目的</th></tr></thead>
 <tbody>
-<tr><td data-label="サービス（送り先）">Firebase Authentication（Google）</td><td data-label="送る情報">ログインの情報・IP アドレス・端末とアプリの情報</td><td data-label="運営者の目的">ログインのため</td><td data-label="送り先の目的">ログインの処理と、不正な利用の防止</td></tr>
+<tr><td data-label="サービス（送り先）">Firebase Authentication（Google）</td><td data-label="送る情報">ログインの情報（メールアドレスとパスワードで登録した方は、その両方）・IP アドレス・端末とアプリの情報</td><td data-label="運営者の目的">ログインのため、確認とパスワードの再設定のメールを送るため</td><td data-label="送り先の目的">ログインの処理、メールの送信、不正な利用の防止</td></tr>
+<tr><td data-label="サービス（送り先）">Firebase Authentication のメールのリンクのページ（Google。確認や再設定のメールのリンクが、アプリでなくブラウザで開いたとき）</td><td data-label="送る情報">IP アドレス・ブラウザの情報・開いた URL（確認や再設定に使う番号を含みます）・再設定のときに入れた新しいパスワード</td><td data-label="運営者の目的">アプリのない端末でも、メールアドレスの確認とパスワードの再設定ができるようにするため</td><td data-label="送り先の目的">確認と再設定の処理、不正な利用の防止</td></tr>
 <tr><td data-label="サービス（送り先）">Cloud Firestore・Cloud Storage・Cloud Functions（Google）</td><td data-label="送る情報">「取得する情報と利用目的」の表の情報（操作・不具合・広告の記録を除く）・IP アドレス</td><td data-label="運営者の目的">日記を保存し、メンバーに届けるため</td><td data-label="送り先の目的">運営者に代わって保存と処理を行うため</td></tr>
 <tr><td data-label="サービス（送り先）">Firebase Cloud Messaging（Google）と、Apple の通知のサービス</td><td data-label="送る情報">インストール ID・Apple の通知の宛先・端末とアプリの情報・日記と投稿の ID・ページの日付・通知の文（「通知に本文を表示」がオンのときは、日記の名前・ニックネーム・本文の先頭 100 文字まで）</td><td data-label="運営者の目的">通知を届けるため</td><td data-label="送り先の目的">通知の配信</td></tr>
 <tr><td data-label="サービス（送り先）">Firebase App Check（Google）と、Apple の App Attest</td><td data-label="送る情報">端末が作る証明・端末とアプリの情報</td><td data-label="運営者の目的">本物のアプリからの通信かを確かめるため</td><td data-label="送り先の目的">証明の確認</td></tr>
@@ -126,12 +130,12 @@
 <tr><td data-label="サービス（送り先）">App Store（Apple）</td><td data-label="送る情報">購入の情報と、アカウントの ID から作る番号</td><td data-label="運営者の目的">プレミアムの購入・復元・更新の確認のため</td><td data-label="送り先の目的">支払いの処理と購入の管理</td></tr>
 <tr><td data-label="サービス（送り先）">Apple でサインイン（Apple）</td><td data-label="送る情報">ログインの情報・IP アドレス</td><td data-label="運営者の目的">ログインのため</td><td data-label="送り先の目的">本人の確認</td></tr>
 <tr><td data-label="サービス（送り先）">Google でログイン（Google）</td><td data-label="送る情報">ログインの情報・IP アドレスと、そこから割り出すおおよその地域・端末の識別子・端末とアプリの情報・ログインの画面の使われ方。Google のログインの画面で電話番号などを入力したときは、その情報（本アプリには届きません）</td><td data-label="運営者の目的">ログインのため</td><td data-label="送り先の目的">本人の確認、不正な利用の防止、Google のサービスの分析</td></tr>
-<tr><td data-label="サービス（送り先）">Firebase Hosting（Google。鍵のリンクのページ）</td><td data-label="送る情報">IP アドレス・ブラウザの情報・開いた URL（鍵を含みます）</td><td data-label="運営者の目的">アプリを入れていない人に、入れ方を案内するため</td><td data-label="送り先の目的">ページの配信と、不正な利用の防止</td></tr>
+<tr><td data-label="サービス（送り先）">Firebase Hosting（Google。鍵のリンクのページと、メールの手続きのあとにアプリへ戻る案内のページ）</td><td data-label="送る情報">IP アドレス・ブラウザの情報・開いた URL（鍵のリンクでは、鍵を含みます）</td><td data-label="運営者の目的">アプリの入れ方と、アプリへの戻り方を案内するため</td><td data-label="送り先の目的">ページの配信と、不正な利用の防止</td></tr>
 <tr><td data-label="サービス（送り先）">GitHub Pages（GitHub。本ポリシーなどのページ）</td><td data-label="送る情報">IP アドレス・ブラウザの情報・開いた URL</td><td data-label="運営者の目的">本ポリシーやサポートのページを表示するため</td><td data-label="送り先の目的">ページの配信と、安全の確保</td></tr>
 </tbody></table></div>
 <ul>
   <li><strong>日記の本文・写真・動画は、Crashlytics・Google アナリティクス・AdMob には送りません</strong>。不具合が OS や仕組みの内側で起きたときは、その仕組みが残した文が不具合の記録に入り、アカウントの ID や日記の ID が含まれることがまれにあります</li>
-  <li><strong>規約に同意する前から送るもの</strong>: ログイン（Firebase Authentication と、Apple でサインイン・Google でログイン）・アカウントがあるかの確認（Cloud Firestore）・App Check と App Attest・Crashlytics・Remote Config。本アプリを動かすために必要なため、はじめて開いたときから送ります。Google アナリティクスは同意のあとから、広告の仕組みは本棚か設定ではじめて広告を読み込むときから動かします</li>
+  <li><strong>規約に同意する前から送るもの</strong>: ログイン（Firebase Authentication と、Apple でサインイン・Google でログイン。メールアドレスでの登録と確認のメールを含みます）・アカウントがあるかの確認（Cloud Firestore）・App Check と App Attest・Crashlytics・Remote Config。本アプリを動かすために必要なため、はじめて開いたときから送ります。Google アナリティクスは同意のあとから、広告の仕組みは本棚か設定ではじめて広告を読み込むときから動かします</li>
   <li><strong>広告について</strong>: 広告には、パーソナライズしない広告だけを使います。それでも Google は、広告を出す回数の制限と集計のために端末の識別子を使うことがあります。プレミアムに加入している方には広告を表示しません</li>
   <li><strong>計測と個人の結び付き</strong>: 計測と不具合の記録に、アカウントの ID・名前・メールアドレスは付けません。ただし、記録に入るインストール ID は、通知の宛先として運営者のサーバーに保存する ID と同じものです。運営者は、この 2 つを突き合わせて利用者を探すことはしません</li>
 </ul>
@@ -157,7 +161,7 @@
 <tbody>
 <tr><td data-label="情報">日記・プロフィール・設定・購入の記録など（Cloud Firestore・Cloud Storage・Cloud Functions）</td><td data-label="保存・処理する場所">日本（東京）</td></tr>
 <tr><td data-label="情報">ログインの情報（Firebase Authentication）</td><td data-label="保存・処理する場所">アメリカ合衆国</td></tr>
-<tr><td data-label="情報">通知・不具合の記録・操作の記録・Remote Config・App Check・広告・鍵のリンクのページ</td><td data-label="保存・処理する場所">場所を選べません。Google の施設のある、どの国でも処理されることがあります</td></tr>
+<tr><td data-label="情報">通知・不具合の記録・操作の記録・Remote Config・App Check・広告・鍵のリンクのページ・メールのリンクのページ</td><td data-label="保存・処理する場所">場所を選べません。Google の施設のある、どの国でも処理されることがあります</td></tr>
 </tbody></table></div>
 <p>アメリカ合衆国の個人情報の保護に関する制度は、個人情報保護委員会の調査のページ（<a href="https://www.ppc.go.jp/enforcement/infoprovision/laws/offshore_report_america/">https://www.ppc.go.jp/enforcement/infoprovision/laws/offshore_report_america/</a> ）をご覧ください。Google は、Firebase で預かる情報の扱いを、データ処理の条件（<a href="https://firebase.google.com/terms/data-processing-terms">https://firebase.google.com/terms/data-processing-terms</a> ）で定めています。</p>
 <h2 id="retention">保存期間</h2>
@@ -168,6 +172,7 @@
 <tr><td data-label="情報">日記に書いたもの（投稿・返信・リアクションと、貼った写真・動画）</td><td data-label="保存期間">自分で消すまで。日記から抜けるときに「書いたものを消す」を選ぶか、アカウントを削除したときも消します。最後の 1 人が抜けると、日記ごと消します</td></tr>
 <tr><td data-label="情報">日記の名前・表紙（自分が選んだ写真も）・紙と、日記のページの記録、日記をつくった人のニックネーム</td><td data-label="保存期間">日記がなくなるまで（選んだ人や記録にある人が、日記から抜けたりアカウントを削除したりしても残ります）</td></tr>
 <tr><td data-label="情報">はじめて使う手続きを途中でやめた方・13 歳未満のため利用できなかった方の、ログインの情報とプロフィール画像</td><td data-label="保存期間">最後に使ってからおよそ 8 日</td></tr>
+<tr><td data-label="情報">メールアドレスの確認をしなかった方の、ログインの情報（ほかの方がまちがえて入れたメールアドレスを含みます）</td><td data-label="保存期間">最後に使ってからおよそ 8 日。確認されない登録が一度にたくさんあったときは、古いものから順に消すため、これより延びることがあります</td></tr>
 <tr><td data-label="情報">ノック</td><td data-label="保存期間">終わってからおよそ 30 日（返事のないノックは 7 日で取り消します）</td></tr>
 <tr><td data-label="情報">日記の鍵</td><td data-label="保存期間">期限が切れてからおよそ 30 日（最後の鍵をつくった人のアカウントの ID は、鍵がつくり直されるか、日記がなくなるまで）</td></tr>
 <tr><td data-label="情報">通報の記録</td><td data-label="保存期間">受けてから 180 日。法令にもとづく求めがあったときは、その対象を、求められた期間に限り、この期限をこえて残すことがあります</td></tr>
@@ -175,7 +180,7 @@
 <tr><td data-label="情報">送る通知の計画</td><td data-label="保存期間">送ってから 7 日</td></tr>
 <tr><td data-label="情報">サーバーの記録（アカウントの ID・日記などの ID・理由の番号・IP アドレス。日記の中身は入れません）</td><td data-label="保存期間">30 日</td></tr>
 <tr><td data-label="情報">サーバーのバックアップ</td><td data-label="保存期間">消してから最長 7 日（プロフィール画像・日記・購入の記録など）</td></tr>
-<tr><td data-label="情報">Google が持つ、ログインと通信の記録</td><td data-label="保存期間">ログインの情報は、アカウントを消してから 180 日以内にバックアップからも消えます。IP アドレスは、ログインの分が数週間、鍵のリンクのページの分が数か月です</td></tr>
+<tr><td data-label="情報">Google が持つ、ログインと通信の記録</td><td data-label="保存期間">ログインの情報は、アカウントを消してから 180 日以内にバックアップからも消えます。IP アドレスは、ログインの分が数週間、鍵のリンクとメールのリンクのページの分が数か月です</td></tr>
 <tr><td data-label="情報">操作の記録（Google アナリティクス）</td><td data-label="保存期間">2 か月（1 件ごとの記録。回数などの集計は残ります）</td></tr>
 <tr><td data-label="情報">不具合の記録（Firebase Crashlytics）</td><td data-label="保存期間">90 日（そのあと、Google が順に消します）</td></tr>
 <tr><td data-label="情報">お問い合わせのメールと、その対応の記録</td><td data-label="保存期間">対応を終えてから 1 年（不適切な内容の報告についてのものは 180 日）</td></tr>
@@ -187,7 +192,7 @@
   <li>通信は HTTPS で暗号化し、App Check で、本物のアプリからの通信だけをサーバーで受け付けます</li>
   <li>サーバーの決まり（セキュリティルール）で、日記はメンバーだけが、設定やしおりなどは本人だけが読めるようにします。通報・購入・鍵の記録は、サーバーの処理だけが書きます</li>
   <li>本番の情報を管理の画面で扱えるのは、運営者だけです。見る範囲は「通信の秘密と、運営者が日記の中身を見るとき」のとおりに限ります</li>
-  <li>サーバーの記録に、日記の本文・名前・メールアドレス・購入の ID・鍵を書きません</li>
+  <li>サーバーの記録に、日記の本文・名前・メールアドレス・パスワード・購入の ID・鍵を書きません</li>
   <li>運営者の仕組みでは、ほかの人が書いた日記の中身を、端末のバックアップに残しません</li>
 </ul>
 <p>漏えいなどが起きたときは、法令に従って、関係する役所への報告と、本人への通知を行います。</p>
@@ -201,7 +206,7 @@
 <h2 id="requests">開示・<wbr>訂正・<wbr>利用停止等の<wbr>請求</h2>
 <p>利用者は、運営者が持っている自分の情報について、利用目的の通知、開示、訂正・追加・削除、利用の停止・消去、第三者への提供の停止を請求できます。手数料はかかりません。請求は、下のお問い合わせ先までメールでご連絡ください。</p>
 <ul>
-  <li><strong>ご本人の確かめ方</strong>: 運営者がお知らせする名前の日記を、アプリで新しくつくっていただきます。アプリを使えないときは、アカウントに登録されているメールアドレス（Google でログインしていた場合）に確認のメールを送ります。どちらもできないときは、請求に応じられないことがあります</li>
+  <li><strong>ご本人の確かめ方</strong>: 運営者がお知らせする名前の日記を、アプリで新しくつくっていただきます。アプリを使えないときは、アカウントに登録されているメールアドレス（Google か、メールアドレスとパスワードでログインしていた場合。確認が済んでいるアドレスに限ります）に確認のメールを送ります。どちらもできないときは、請求に応じられないことがあります</li>
   <li><strong>お渡しするもの</strong>: 本人が書いたものと、本人の情報です。ほかの方が書いたもの・写真は含みません。ほかの方の権利や利益を害するおそれがあるときなど、法令で認められる場合は、全部または一部をお答えしないことがあります</li>
   <li>確かめたあと、遅滞なく対応します</li>
 </ul>
